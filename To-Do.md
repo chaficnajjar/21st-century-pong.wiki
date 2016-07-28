@@ -1,0 +1,16 @@
+- [x] Comment code
+- [x] Enhance AI
+- [x] Add collision sounds
+- [x] Add joystick support
+- [x] Convert to OOP
+- [x] Test on OS X
+- [ ] Processor independent game speed
+- [ ] Finish the Windows version
+- [ ] Add game menu
+- [ ] Add themes
+- [ ] Add keyboard support
+- [ ] Add multiplayer option (local and remote)
+- [ ] Add different resolutions
+- [ ] Add AI difficulty
+- [ ] Use C++11 smart pointers
+- [ ] Add lua code
